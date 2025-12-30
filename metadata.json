@@ -1,0 +1,7 @@
+{
+  "name": "Professor IA - Sala de Aula Virtual",
+  "description": "Uma experiência imersiva de sala de aula onde um professor inteligente explica conceitos em um quadro branco através de voz.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
